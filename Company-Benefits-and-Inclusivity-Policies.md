@@ -1,0 +1,1 @@
+This is a collection of publicly available benefits and inclusivity policies, organized by company. This will be a growing page, to be amended as companies continue to post their benefits offerings and inclusivity statements.
