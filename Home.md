@@ -1,6 +1,6 @@
 Welcome to the Loc-Transparency-Project wiki!
 
-This project is an initiative by Connor Wertz and other colleagues within the Localization industry. Through this initiative, we hope to gather information relevant to jobseekers within the Localization industry, including but not limited to worker's rights, labor, antitrust, and other relevant laws. Through this information, we hope to empower workers and jobseekers alike, to help them learn their rights and avoid being taken advantage of by companies.
+This project is an initiative by Connor Wertz and other colleagues within the Localization industry. Through this initiative, we hope to gather information relevant to jobseekers within the Localization industry, including but not limited to labor, liability, antitrust, and other relevant laws. Through this information, we hope to empower workers and jobseekers alike, to help them learn their rights and avoid being taken advantage of by companies.
 
 The information in this wiki will be organized via legal category, along with links to resources relevant to the major states where localization jobs are located. This is a work in progress, and we hope that the information will be of use to you all.
 
